@@ -4,6 +4,7 @@ import { ASSETS } from '../../assets/images';
 import type { Program } from '../../types/program';
 import { Button } from '../ui/Button';
 import { Container } from '../ui/Container';
+import { ResponsiveImage } from '../ui/ResponsiveImage';
 
 interface ProgramDetailsHeroProps {
   program: Program;
@@ -53,13 +54,13 @@ export function ProgramDetailsHero({ program }: ProgramDetailsHeroProps) {
               }`}
             >
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#0D0D0D]">
-                <img
-                  src={ASSETS.programs[program.id]}
+                <ResponsiveImage
+                  image={ASSETS.programs[program.id]}
                   alt={program.imageAlt}
-                  width={900}
+                  width={896}
                   height={1200}
-                  loading="eager"
-                  fetchPriority="high"
+                  sizes="(min-width: 1024px) 480px, calc(100vw - 2.5rem)"
+                  priority
                   className="h-full w-full object-cover object-center"
                 />
                 <div className="absolute right-0 bottom-0 left-0 flex items-center justify-between border-t border-[#2A2A2A] bg-[#0D0D0D]/85 px-4 py-2.5">

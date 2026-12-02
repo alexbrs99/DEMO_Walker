@@ -15,6 +15,7 @@ import { Button } from '../components/ui/Button';
 import { Container } from '../components/ui/Container';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { SectionLabel } from '../components/ui/SectionLabel';
+import { ResponsiveImage } from '../components/ui/ResponsiveImage';
 import { COACH_PROFILE } from '../data/brand';
 import { getProgramFaqs } from '../data/faq';
 import { getProgramById } from '../data/programs';
@@ -58,12 +59,12 @@ export function ProgramDetails() {
             <div className="grid grid-cols-1 items-center gap-8 border border-[#2A2A2A] bg-[#181818] p-6 sm:p-10 lg:grid-cols-12">
               <div className="lg:col-span-3">
                 <div className="aspect-[3/4] w-full max-w-[240px] overflow-hidden border border-[#2A2A2A] bg-[#0D0D0D]">
-                  <img
-                    src={ASSETS.jamesAbout}
+                  <ResponsiveImage
+                    image={ASSETS.jamesAbout}
                     alt="James Walker, fictional strength and conditioning coach."
-                    width={480}
-                    height={640}
-                    loading="lazy"
+                    width={896}
+                    height={1200}
+                    sizes="(min-width: 1024px) 240px, 240px"
                     className="h-full w-full object-cover object-top"
                   />
                 </div>

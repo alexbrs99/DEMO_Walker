@@ -1,0 +1,26 @@
+# Cache policy for Cloudflare static assets.
+# Hashed build files can be cached immutably. HTML must revalidate so deploys
+# are visible. This file contains no redirect rules.
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/index.html
+  Cache-Control: no-cache
+
+/
+  Cache-Control: no-cache

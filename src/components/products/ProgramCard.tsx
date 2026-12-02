@@ -2,6 +2,7 @@ import { ArrowRight, Check, Clock, Dumbbell, Repeat } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ASSETS } from '../../assets/images';
 import type { Program } from '../../types/program';
+import { ResponsiveImage } from '../ui/ResponsiveImage';
 
 interface ProgramCardProps {
   program: Program;
@@ -42,12 +43,12 @@ export function ProgramCard({ program }: ProgramCardProps) {
 
       {/* Program Image */}
       <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-[#2A2A2A] bg-[#0D0D0D]">
-        <img
-          src={ASSETS.programs[program.id]}
+        <ResponsiveImage
+          image={ASSETS.programs[program.id]}
           alt={program.imageAlt}
-          width={800}
-          height={600}
-          loading="lazy"
+          width={896}
+          height={1200}
+          sizes="(min-width: 1024px) 380px, (min-width: 768px) 46vw, calc(100vw - 2.5rem)"
           className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
         />
         <div

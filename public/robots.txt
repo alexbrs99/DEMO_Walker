@@ -1,0 +1,11 @@
+# WALKER PERFORMANCE is a fictional demonstration website.
+# There was previously no robots.txt asset. The SPA fallback returned HTML,
+# which Lighthouse flags as an invalid robots file. Crawlers that reject an
+# invalid robots.txt treat the host as crawlable, and the pages do not send
+# a noindex directive. Allow below keeps that effective policy and makes the
+# file valid. It does not add new business claims.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.anbaisystems.uk/sitemap.xml

@@ -1,6 +1,7 @@
 import { ASSETS } from '../../assets/images';
 import { BRAND } from '../../data/brand';
 import { Container } from '../ui/Container';
+import { ResponsiveImage } from '../ui/ResponsiveImage';
 
 export function Philosophy() {
   return (
@@ -10,12 +11,13 @@ export function Philosophy() {
       className="relative overflow-hidden border-b border-[#2A2A2A] bg-[#0D0D0D]"
     >
       <div className="relative flex min-h-[380px] items-center sm:min-h-[460px] lg:min-h-[520px]">
-        <img
-          src={ASSETS.philosophyGym}
+        <ResponsiveImage
+          image={ASSETS.philosophyGym}
           alt="Calibrated matte-black weight plates and steel barbell in dramatic industrial gym lighting."
-          width={1600}
-          height={900}
-          loading="lazy"
+          width={1376}
+          height={768}
+          sizes="100vw"
+          pictureClassName="absolute inset-0 h-full w-full"
           className="absolute inset-0 h-full w-full object-cover object-center opacity-45"
         />
         <div

@@ -1,6 +1,7 @@
 import { ASSETS } from '../../assets/images';
 import { COACH_PROFILE } from '../../data/brand';
 import { Container } from '../ui/Container';
+import { ResponsiveImage } from '../ui/ResponsiveImage';
 import { SectionHeading } from '../ui/SectionHeading';
 import { SectionLabel } from '../ui/SectionLabel';
 
@@ -17,12 +18,12 @@ export function About() {
           <div className="lg:col-span-5">
             <div className="relative border border-[#2A2A2A] bg-[#181818] p-2 sm:p-3">
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#0D0D0D]">
-                <img
-                  src={ASSETS.jamesAbout}
+                <ResponsiveImage
+                  image={ASSETS.jamesAbout}
                   alt="James Walker standing beside a loaded barbell in a dark industrial training facility."
                   width={900}
                   height={1200}
-                  loading="lazy"
+                  sizes="(min-width: 1024px) 480px, calc(100vw - 2.5rem)"
                   className="h-full w-full object-cover object-top"
                 />
                 <div className="absolute right-0 bottom-0 left-0 flex items-center justify-between border-t border-[#2A2A2A]/80 bg-[#0D0D0D]/85 px-4 py-2.5">

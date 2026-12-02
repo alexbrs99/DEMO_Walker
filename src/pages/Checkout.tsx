@@ -7,6 +7,7 @@ import { Navbar } from '../components/layout/Navbar';
 import { Button } from '../components/ui/Button';
 import { Container } from '../components/ui/Container';
 import { SectionLabel } from '../components/ui/SectionLabel';
+import { ResponsiveImage } from '../components/ui/ResponsiveImage';
 import { getProgramById } from '../data/programs';
 import { useDocumentTitle } from '../utils/useDocumentTitle';
 import { NotFound } from './NotFound';
@@ -117,11 +118,12 @@ export function Checkout() {
 
               <div className="mt-5 flex flex-col gap-6 border-b border-[#2A2A2A] pb-6 sm:flex-row">
                 <div className="aspect-[3/4] w-28 shrink-0 overflow-hidden border border-[#2A2A2A] bg-[#0D0D0D]">
-                  <img
-                    src={ASSETS.programs[program.id]}
+                  <ResponsiveImage
+                    image={ASSETS.programs[program.id]}
                     alt={program.imageAlt}
-                    width={224}
-                    height={298}
+                    width={896}
+                    height={1200}
+                    sizes="112px"
                     className="h-full w-full object-cover"
                   />
                 </div>

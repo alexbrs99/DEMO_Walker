@@ -6,6 +6,7 @@ import { Navbar } from '../components/layout/Navbar';
 import { Button } from '../components/ui/Button';
 import { Container } from '../components/ui/Container';
 import { SectionLabel } from '../components/ui/SectionLabel';
+import { ResponsiveImage } from '../components/ui/ResponsiveImage';
 import { getProgramById } from '../data/programs';
 import { useDocumentTitle } from '../utils/useDocumentTitle';
 import { DEMO_ORDER_STORAGE_KEY, type DemoOrderRecord } from './Checkout';
@@ -88,11 +89,12 @@ export function Confirmation() {
             <div className="mt-8 grid grid-cols-1 gap-6 border-y border-[#2A2A2A] py-8 sm:grid-cols-12 sm:items-center">
               <div className="sm:col-span-4">
                 <div className="aspect-[3/4] w-36 overflow-hidden border border-[#2A2A2A] bg-[#0D0D0D] sm:w-full">
-                  <img
-                    src={ASSETS.programs[program.id]}
+                  <ResponsiveImage
+                    image={ASSETS.programs[program.id]}
                     alt={program.imageAlt}
-                    width={450}
-                    height={600}
+                    width={896}
+                    height={1200}
+                    sizes="(min-width: 640px) 224px, 144px"
                     className="h-full w-full object-cover"
                   />
                 </div>

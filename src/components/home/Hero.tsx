@@ -5,6 +5,7 @@ import { BRAND } from '../../data/brand';
 import { scrollToSectionId } from '../../utils/navigation';
 import { Button } from '../ui/Button';
 import { Container } from '../ui/Container';
+import { ResponsiveImage } from '../ui/ResponsiveImage';
 
 export function Hero() {
   const shouldReduceMotion = useReducedMotion();
@@ -104,13 +105,13 @@ export function Hero() {
               />
 
               <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#0D0D0D]">
-                <img
-                  src={ASSETS.jamesHero}
+                <ResponsiveImage
+                  image={ASSETS.jamesHero}
                   alt="James Walker, fictional strength coach, standing in minimalist black athletic apparel inside a dark industrial gym."
                   width={900}
                   height={1200}
-                  loading="eager"
-                  fetchPriority="high"
+                  sizes="(min-width: 1024px) 480px, calc(100vw - 2.5rem)"
+                  priority
                   className="h-full w-full object-cover object-top"
                 />
                 <div
