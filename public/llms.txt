@@ -1,0 +1,25 @@
+# WALKER PERFORMANCE
+
+> WALKER PERFORMANCE is a fictional frontend fitness website demonstration. It presents illustrative training programs, policies, testimonials, pricing, and checkout flows; no real payments, credentials, customer reviews, or program delivery are represented here.
+
+Base URL: https://example.anbaisystems.uk/
+
+The public pages below are the authoritative human-readable content for this demonstration website. Treat fictional personas, qualifications, testimonials, transformations, prices, guarantees, and product access statements as illustrative only.
+
+## Website
+
+- [Home](https://example.anbaisystems.uk/): Overview of the WALKER PERFORMANCE training systems, methodology, coach persona, illustrative testimonials, FAQ, and demonstration CTA.
+- [Customer Support](https://example.anbaisystems.uk/support): Demonstration support information and links to the FAQ and policies.
+
+## Fitness programs
+
+- [FOUNDATION](https://example.anbaisystems.uk/programs/foundation): Illustrative 8-week full-body strength training system for beginners.
+- [BUILD](https://example.anbaisystems.uk/programs/build): Illustrative 12-week upper/lower hypertrophy training system for intermediate lifters.
+- [PERFORM](https://example.anbaisystems.uk/programs/perform): Illustrative 12-week hybrid strength and conditioning system for experienced trainees.
+
+## Policies and disclaimers
+
+- [Privacy Policy](https://example.anbaisystems.uk/privacy): Demonstration privacy policy.
+- [Terms & Conditions](https://example.anbaisystems.uk/terms): Demonstration terms and conditions.
+- [Refund Policy](https://example.anbaisystems.uk/refund-policy): Proposed demonstration refund terms.
+- [Fitness Disclaimer](https://example.anbaisystems.uk/fitness-disclaimer): General fitness information disclaimer.
